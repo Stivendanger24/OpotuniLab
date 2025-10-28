@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OportuniLab</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <!-- Iconos -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    
+    <!-- CSS personalizado -->
+    <style>
+        body {
+            background-color: #212529;
+            color: white;
+            padding-top: 56px;
+        }
+        
+        .section-padding {
+            padding: 70px 0;
+        }
+        
+        .carousel-item {
+            height: 90vh;
+            min-height: 300px;
+        }
+        
+        .carousel-caption {
+            bottom: 220px;
+            z-index: 2;
+        }
+        
+        .carousel-caption h5 {
+            font-size: 45px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-top: 25px;
+        }
+        
+        .carousel-caption p {
+            width: 60%;
+            margin: auto;
+            font-size: 18px;
+            line-height: 1.9;
+        }
+        
+        .carousel-inner:before {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            background: rgba(0, 0, 0, 0.7);
+            z-index: 1;
+        }
+        
+        .card {
+            border: none;
+            border-radius: 10px;
+            overflow: hidden;
+            margin-bottom: 20px;
+            transition: all 0.3s ease;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+        
+        .card-body i {
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+        
+        .navbar {
+            padding: 15px 0;
+        }
+        
+        .navbar-brand {
+            font-weight: 700;
+            font-size: 24px;
+        }
+        
+        .text-primary {
+            color: #0d6efd !important;
+        }
+        
+        .about-img img {
+            border-radius: 10px;
+        }
+        
+        .section-header h2 {
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+        
+        .img-fluid.rounded-circle {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            margin: 0 auto 20px;
+        }
+        
+        footer {
+            padding: 20px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Barra de navegación -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a href="#" class="navbar-brand"><span class="text-primary">Oportuni</span>Lab</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarS"
+                aria-controls="navbarS" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarS">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a href="#POSTULARME-epigrafe" class="nav-link">
+                            <i class="fa fa-search"></i> BUSCAR OFERTAS
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">
+                            <i class="fa fa-file"></i> HOJA DE VIDA
+                        </a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#HOJA-epigrafe" id="capacitacionDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            <i class="fa fa-lightbulb-o"></i> DOCUMENTACIÓN
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="capacitacionDropdown">
+                            <li><a class="dropdown-item" href="../archivos/CATALOGODESERVICIOSTIC.pdf" target="_blank">CATÁLOGO DE SERVICIOS TIC</a></li>
+                            <li><a class="dropdown-item" href="../archivos/DOCUMENTOPROYECTO.pdf" target="_blank">ESPECIFICACIÓN DE ARQUITECTURA</a></li>
+                            <li><a class="dropdown-item" href="https://docs.google.com/forms/d/e/1FAIpQLScFrXoa0Hk1rVPQtNQIKy_wJ27SoY6afFSeOnHyJ2MZ9miOzA/viewform" target="_blank">ENCUESTA DE SATISFACCIÓN</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a href="registrate.html" class="nav-link">
+                            <i class="fa fa-users"></i> REGISTRARSE
+                        </a>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#HOJA-epigrafe" id="capacitacionDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                <i class="fa fa-lightbulb-o"></i> CAPACÍTATE
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="capacitacionDropdown">
+                                <li><a class="dropdown-item" href="https://www.sena.edu.co/es-co/Paginas/default.aspx" target="_blank">SENA</a></li>
+                                <li><a class="dropdown-item" href="https://capacitateparaelempleo.org/" target="_blank">CARLOS SLIM</a></li>
+                            </ul>
+                        </li>
+                    <li class="nav-item">
+                        <a href="prueba.html" class="nav-link">
+                            <i class="fa fa-cog"></i> INICIAR SESIÓN
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Carrusel -->
+    <div id="carouselE" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselE" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselE" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselE" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="../img/coca.png" class="d-block w-100" alt="Imagen de portada 1">
+                <div class="carousel-caption">
+                    <h5>¡no creas que no tienes posibilidades!</h5>
+                    <p>Tu futuro, tu carrera, tus oportunidades: <strong>OportuniLab,</strong> donde los sueños se convierten en realidad.</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="../img/pobres.png" class="d-block w-100" alt="Imagen de portada 2">
+                <div class="carousel-caption">
+                    <h5>¡consigue el trabajo de tus sueños!</h5>
+                    <p>Tu futuro, tu carrera, tus oportunidades: <strong>OportuniLab,</strong> donde los sueños se convierten en realidad.</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="../img/capacitando.jpg" class="d-block w-100" alt="Imagen de portada 3">
+                <div class="carousel-caption">
+                    <h5>¡envíanos tu hoja de vida!</h5>
+                    <p>Tu futuro, tu carrera, tus oportunidades: <strong>OportuniLab,</strong> donde los sueños se convierten en realidad.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselE" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselE" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+    <!-- Sección Nosotros -->
+    <section class="nosotros section-padding">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="section-header text-center text-white pb-5">
+                        <h2>Si sabes de sistemas y buscas trabajo ¡OportuniLab es tu mejor Opción!</h2>
+                        <h5>La carrera con mejor demanda en el mercado</h5>
+                        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Eos consequatur vel suscipit
+                            eveniet, dolore architecto ducimus quam veritatis. <br> Quos quas necessitatibus numquam a, ipsum
+                            accusantium ut consequuntur architecto hic soluta!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección About -->
+    <section class="about section-padding">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-12 col-12">
+                    <div class="about-img">
+                        <img src="../img/about.jpg" class="img-fluid" alt="Imagen de nosotros">
+                    </div>
+                </div>
+                <div class="col-lg-8 col-md-12 col-12 ps-lg-5 mt-md-5">
+                    <div class="abaout-text text-white">
+                        <h2 id="HOJA-epigrafe">¡Tips de mejora para tu hoja de vida!</h2>
+                        <h5>Haz que tu currículum sea visible para miles de empresas en nuestra bolsa de trabajo.
+                        </h5><br>
+                        <p><strong>Inscripción sin costo.</strong> Encuentra tu próximo empleo hoy</p>
+                        <p><strong>Nuevas oportunidades diariamente.</strong> Trabajos que coinciden con tu
+                            experiencia.</p>
+                        <p><strong>Notificaciones personalizadas.</strong> Crea tus alertas de empleo y nosotros te
+                            mantendremos informado.</p>
+                        <p><strong>Optimiza tu perfil.</strong> Destaca profesionalmente y aumenta tu visibilidad.
+                        </p>
+                        <a href="#" class="btn btn-primary">MAS INFORMACIÓN</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Servicios -->
+    <section class="services section-padding">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="section-header text-center text-white pb-5">
+                        <h2>Publica tus ofertas en el portal de empleo con mayor audiencia en Latinoamérica</h2>
+                        <p>Tenemos las mejores herramientas que son necesarias para que puedas mejorar la búsqueda
+                            de empleo y ser seleccionado, la inteligencia artificial de nuestra parte puede mejorar de una forma
+                            fantástica tu currículum.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <!-- MEJORA TU HOJA DE VIDA CON INTELIGENCIA ARTIFICIAL -->
+                <div class="col-12 col-md-12 col-lg-4">
+                    <div class="card text-white text-center bg-dark pb-2">
+                        <div class="card-body">
+                            <i class="bi bi-robot"></i>
+                            <h3 class="card-title">Hoja de Vida con IA</h3>
+                            <p class="lead">
+                                Una hoja de vida con inteligencia artificial no solo demuestra tu experiencia técnica,
+                                sino que también muestra tu capacidad de innovación y adaptación a las últimas
+                                tendencias tecnológicas.
+                            </p>
+                            <button class="btn bg-primary text-white">MAS INFORMACIÓN</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- CREAR O MEJORAR TU PORTAFOLIO CON INTELIGENCIA ARTIFICIAL -->
+                <div class="col-12 col-md-12 col-lg-4">
+                    <div class="card text-white text-center bg-dark pb-2">
+                        <div class="card-body">
+                            <i class="bi bi-wifi"></i>
+                            <h3 class="card-title">Portafolio con IA</h3>
+                            <p class="lead">
+                                Crear un portafolio personal con inteligencia artificial (IA) puede ser una excelente
+                                manera de destacarte en el mundo de la tecnología y demostrar tus habilidades en este
+                                campo.
+                            </p>
+                            <button class="btn bg-primary text-white">MAS INFORMACIÓN</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- APRENDE UN POCO MAS, CURSOS DE PROGRAMACIÓN, SOPORTE, TESTING Y DEMAS... -->
+                <div class="col-12 col-md-12 col-lg-4">
+                    <div class="card text-white text-center bg-dark pb-2">
+                        <div class="card-body">
+                            <i class="bi bi-book"></i>
+                            <h3 class="card-title">Aprende un poco más</h3>
+                            <p class="lead">
+                                Tenemos cursos de Programación (frontend, backend), soporte (nivel 1, 2 y 3)
+                                testing, seguridad de la información, SQL,
+                                gestión en bases de datos, inteligencia artificial y mucho más...
+                            </p>
+                            <button class="btn bg-primary text-white">MAS INFORMACIÓN</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Portafolio/Ofertas -->
+    <section class="portafolio section-padding">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="section-header text-center text-white pb-5">
+                        <h2 id="POSTULARME-epigrafe">¡Estas son algunas ofertas destacadas!</h2>
+                        <p>En esta parte no solo podrás encontrar algunas ofertas que te puedan interesar... <br> 
+                           sino que también te pueden llevar a mejores oportunidades y aprendizaje personal.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- OFERTAS DE EMPLEO -->
+            <div class="row">
+                <div class="col-12 col-md-12 col-lg-4">
+                    <div class="card text-light text-center bg-dark pb-2">
+                        <div class="card-body text-white">
+                            <div class="img-area mb-4">
+                                <img src="../img/team-1.jpg" class="img-fluid" alt="Imagen de oferta 1">
+                            </div>
+                            <h3><strong>Gerente de Proyectos</strong></h3>
+                            <p class="lead">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Autem
+                                voluptates eligendi, qui asperiores totam fugiat officia aliquam fuga, reiciendis quaerat ex
+                                adipisci non veniam sit numquam optio, eius dolorem culpa.
+                            </p>
+                            <button class="btn bg-primary text-white">MAS INFORMACIÓN</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-12 col-lg-4">
+                    <div class="card text-light text-center bg-dark pb-2">
+                        <div class="card-body text-white">
+                            <div class="img-area mb-4">
+                                <img src="../img/team-2.jpg" class="img-fluid" alt="Imagen de oferta 2">
+                            </div>
+                            <h3><strong>Desarrollador Junior</strong></h3>
+                            <p class="lead">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Autem
+                                voluptates eligendi, qui asperiores totam fugiat officia aliquam fuga, reiciendis quaerat ex
+                                adipisci non veniam sit numquam optio, eius dolorem culpa.
+                            </p>
+                            <button class="btn bg-primary text-white">MAS INFORMACIÓN</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-12 col-lg-4">
+                    <div class="card text-light text-center bg-dark pb-2">
+                        <div class="card-body text-white">
+                            <div class="img-area mb-4">
+                                <img src="../img/team-3.jpg" class="img-fluid" alt="Imagen de oferta 3">
+                            </div>
+                            <h3><strong>Ingeniero en Seguridad</strong></h3>
+                            <p class="lead">Lorem ipsum dolor sit amet consectetur, adipisicing elit.<br> Autem
+                                voluptates eligendi, qui asperiores totam fugiat officia aliquam fuga,<br> reiciendis quaerat ex
+                                adipisci non veniam sit numquam optio, eius dolorem culpa.
+                            </p>
+                            <button class="btn bg-primary text-white">MAS INFORMACIÓN</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Equipo -->
+    <section class="team section-padding">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="section-header text-center text-white pb-5">
+                        <h2 id="NOSOTROS-epigrafe"><b>Nosotros</b></h2>
+                        <p>Somos un grupo de ingenieros encargados de que nuestros colegas <br>
+                            tengan la oportunidad de mejores condiciones laborales, teniendo la 
+                            posibilidad de quedar con la vacante que se ajuste a su calidad de vida.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card text-center bg-dark">
+                        <div class="card-body text-white">
+                            <img src="../img/team-4.jpg" class="img-fluid rounded-circle" alt="Foto de equipo 1">
+                            <h3 class="card-title py-2">BRANDON</h3>
+                            <p class="card-text">
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae optio voluptatem
+                                repudiandae excepturi dolor a porro
+                            </p>
+                            <p class="socials">
+                                <i class="bi bi-twitter text-white mx-1"></i>
+                                <i class="bi bi-facebook text-white mx-1"></i>
+                                <i class="bi bi-instagram text-white mx-1"></i>
+                                <i class="bi bi-linkedin text-white mx-1"></i>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card text-center bg-dark">
+                        <div class="card-body text-white">
+                            <img src="../img/project-3.jpg" class="img-fluid rounded-circle" alt="Foto de equipo 2">
+                            <h3 class="card-title py-2">JONATHAN</h3>
+                            <p class="card-text">
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae optio voluptatem
+                                repudiandae excepturi dolor a porro
+                            </p>
+                            <p class="socials">
+                                <i class="bi bi-twitter text-white mx-1"></i>
+                                <i class="bi bi-facebook text-white mx-1"></i>
+                                <i class="bi bi-instagram text-white mx-1"></i>
+                                <i class="bi bi-linkedin text-white mx-1"></i>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card text-center bg-dark">
+                        <div class="card-body text-white">
+                            <img src="../img/project-2.jpg" class="img-fluid rounded-circle" alt="Foto de equipo 3">
+                            <h3 class="card-title py-2">JEFRITH</h3>
+                            <p class="card-text">
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae optio voluptatem
+                                repudiandae excepturi dolor a porro
+                            </p>
+                            <p class="socials">
+                                <i class="bi bi-twitter text-white mx-1"></i>
+                                <i class="bi bi-facebook text-white mx-1"></i>
+                                <i class="bi bi-instagram text-white mx-1"></i>
+                                <i class="bi bi-linkedin text-white mx-1"></i>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Contacto -->
+    <section class="contact section-padding">
+        <div class="container mt-5 mb-5">
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="section-header text-center text-white pb-5">
+                        <h2>¡Contáctanos!</h2>
+                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Harum labore eius et ex recusandae
+                            obcaecati repellat reprehenderit,<br> veniam voluptas quaerat eligendi iusto id.
+                            Consequuntur sed tenetur aspernatur nobis! Assumenda, architecto.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="row m-0">
+                <div class="col-md-12 p-0 pt-4 pb-4">
+                    <form action="#" class="bg-dark p-4 m-auto">
+                        <div class="row">
+                            <div class="col-md-12">
+                                <div class="mb-3">
+                                    <input type="text" class="form-control" placeholder="Nombre">
+                                </div>
+                            </div>
+                            <div class="col-md-12">
+                                <div class="mb-3">
+                                    <input type="email" class="form-control" placeholder="Correo">
+                                </div>
+                            </div>
+                            <div class="col-md-12">
+                                <div class="mb-3">
+                                    <textarea class="form-control" placeholder="Mensaje" rows="3"></textarea>
+                                </div>
+                            </div>
+                            <button class="btn btn-primary btn-lg btn-block mt-3">Enviar</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark p-2 text-center">
+        <div class="container">
+            <p class="text-white">¡Tu camino hacia el éxito profesional comienza aquí! <br>@Stiven'G</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript de Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
